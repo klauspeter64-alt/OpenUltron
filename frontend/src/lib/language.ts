@@ -11,7 +11,7 @@ export function isHindi(text: string): boolean {
 
 /** Added to the rules for one answer: the language of what was just said, so earlier talk in another one doesn't decide. */
 export function replyIn(said: string, lang: string): string {
-  if (!/^en/.test(lang)) return ''; // Hindi and Portuguese are chosen in Settings
+  if (!/^en/.test(lang)) return ''; // Hindi, Portuguese and German are chosen in Settings
   const words = said.match(/[\p{L}\p{M}]+/gu) ?? [];
   if (!words.length) return '';
   const hinglish = said.match(HINGLISH)?.length ?? 0;
