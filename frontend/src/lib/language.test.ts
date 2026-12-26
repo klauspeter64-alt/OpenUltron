@@ -16,6 +16,7 @@ describe('replyIn', () => {
   it('leaves a language chosen in Settings alone', () => {
     expect(replyIn('What is the weather?', 'hi-IN')).toBe('');
     expect(replyIn('What is the weather?', 'pt-BR')).toBe('');
+    expect(replyIn('What is the weather?', 'de-DE')).toBe('');
   });
   it('says nothing about numbers alone', () => expect(replyIn('12', 'en-IN')).toBe(''));
 });
