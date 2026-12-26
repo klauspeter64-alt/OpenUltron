@@ -2465,6 +2465,7 @@ export function UltronPage() {
                   <option value="en-IN">English (India)</option>
                   <option value="en-GB">English (UK)</option>
                   <option value="en-US">English (US)</option>
+                  <option value="de-DE">Deutsch (Ultron antwortet auf Deutsch)</option>
                   <option value="hi-IN">Hindi (Ultron replies in Hindi)</option>
                   <option value="pt-BR">Português (Brasil)</option>
                 </select>
